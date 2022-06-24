@@ -12,6 +12,7 @@ With the exception of priority are all other settings optional, tho at least one
   - [Placeholders](#placeholders)
 - [Priority](#priority)
 - [Conditions](#conditions)
+  - [Operants](#operants)
 - [MOTD](#motd)
 - [Players](#players)
 - [PlayerCount](#playercount)
