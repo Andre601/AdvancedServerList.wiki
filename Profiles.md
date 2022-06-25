@@ -43,15 +43,16 @@ Placeholders can be used in all options except for [Priority](#priority).
 
 Please make sure to read the Notes about possible limitations.
 
-| Placeholder          | Notes                                                                                                             |
-| -------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| `${players online}`  | Displays the current amount of players online.                                                                    |
-| `${players max}`     | Displays the total amount of players that can join.                                                               |
-| `${player name}`     | Displays the name of the player. Requires the player to have joined at least once and will display `?` otherwise. |
-| `${player protocol}` | Displays the player's protocol version (i.e. 759 for 1.19).                                                       |
-| `${player version}`  | Displays the player's MC version. This is only supported on Velocity.                                             |
+| Placeholder                    | Notes                                                                                                             |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
+| `${players online}`            | Displays the current amount of players online.                                                                    |
+| `${players max}`               | Displays the total amount of players that can join.                                                               |
+| `${player name}`               | Displays the name of the player. Requires the player to have joined at least once and will display `?` otherwise. |
+| `${player protocol}`           | Displays the player's protocol version (i.e. 759 for 1.19).                                                       |
+| `${player version}`            | Displays the player's MC version. This is only supported on Velocity.                                             |
+| Any PlaceholderAPI placeholder | Use the `%placeholder%` pattern for those. Only supported on Spigot/PaperMC.                                      |
 
-If you have an idea for another placeholder, let me know and I may add it, if it is doable.
+If you have an idea for another placeholder, let me know and I may add it if it is doable.
 
 ----
 
