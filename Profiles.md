@@ -91,7 +91,8 @@ Due to how expressions are currently parsed can you only use one operant per ent
 
 ## MOTD
 > **Type:** String List  
-> **Required:** No[^1]
+> **Required:** No[^1]  
+> **Supported formatting:** Advanced
 
 Allows you to set the MOTD to display in the server list.  
 The plugin will only use the first two lines provided. Any extra ones will be ignored.
@@ -102,7 +103,8 @@ Basic colours such as `<aqua>` but also HEX colours (1.16+ only) and Gradients a
 
 ## Players
 > **Type:** String List
-> **Required:** No[^1]
+> **Required:** No[^1]  
+> **Supported formatting:** Basic
 
 Allows you to override the hover text that usually shows the players online.
 
@@ -112,7 +114,8 @@ Only basic colours through the MiniMessage format (i.e. `<aqua>`) are supported.
 
 ## PlayerCount
 > **Type:** String  
-> **Required:** No[^1]
+> **Required:** No[^1]  
+> **Supported formatting:** Basic
 
 Allows you to override the text that usually displays the current and total amount of players for the server.
 
