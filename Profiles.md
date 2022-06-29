@@ -101,7 +101,7 @@ Remove this option or set it to `motd: []` to not change the MOTD.
 Basic colours such as `<aqua>` but also HEX colours (1.16+ only) and Gradients are supported through the MiniMessage format.
 
 ## Players
-> **Type:** String List
+> **Type:** String List  
 > **Required:** No[*](#note)
 
 Allows you to override the hover text that usually shows the players online.
