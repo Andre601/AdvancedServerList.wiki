@@ -21,20 +21,20 @@ With the exception of priority are all other settings optional, tho at least one
 
 ## Formatting
 
-The following information can be applied to all text-options available.
+The following information can be applied to all text options available, with the exception of [conditions](#conditions) not supporting MiniMessage formatting.
 
 ### MiniMessage
 
 AdvancedServerList uses MiniMessage from Kyori Adventure to format text.  
-Depending on the option used can you either use Advanced formattings, such as 24-Bit HEX colours, gradients and translatables, or only use basic formatting with colours such as `<aqua>` or `<red>`.
+While the [MOTD](#motd) option supports more advanced formatting such as HEX colours, gradients and translatable lines, are only basic color and formatting codes such as `<red>` or `<bold>` supported for [players](#players) and [playerCount](#playercount).
 
-Whether an option supports advanced or basic formatting is mentioned in the `Supported Formatting` section.
+The following MiniMessage features are NOT supported for any kind of config option:
 
-No matter the config option, the following things are not supported:
+- Hover Actions (Show text, show item, etc.)
+- Click Actions (Execute command, suggest command, etc.)
+- Custom Fonts (May work, but would require an already active resource pack with the font)
 
-- Hover Actions
-- Click Actions
-- Custom Fonts
+Also, remember that features such as HEX colours only work on a 1.16+ server/proxy and will be downsampled to normal colors on older versions by the Adventure library.
 
 ### Placeholders
 
@@ -43,14 +43,14 @@ Placeholders can be used in all options except for [Priority](#priority).
 
 Please make sure to read the Notes about possible limitations.
 
-| Placeholder                    | Notes                                                                              |
-| ------------------------------ | ---------------------------------------------------------------------------------- |
-| `${players online}`            | Displays the current amount of players online.                                     |
-| `${players max}`               | Displays the total amount of players that can join.                                |
-| `${player name}`               | Displays the name of the player. Requires the player to have joined at least once. |
-| `${player protocol}`           | Displays the player's protocol version (i.e. 759 for 1.19).                        |
-| `${player version}`            | Displays the player's MC version. This is only supported on Velocity.              |
-| Any PlaceholderAPI placeholder | Use the `%placeholder%` pattern for those. Only supported on Spigot/PaperMC.       |
+| Placeholder                    | Notes                                                                  | Platforms      |
+| ------------------------------ | ---------------------------------------------------------------------- | -------------- |
+| `${players online}`            | Displays the current amount of players online.                         | All            |
+| `${players max}`               | Displays the total amount of players that can join.                    | All            |
+| `${player name}`               | Displays the player's name. Player needs to join at least once before. | All            |
+| `${player protocol}`           | Displays the player's protocol version (i.e. 759 for 1.19).            | All            |
+| `${player version}`            | Displays the player's MC version such as `MC 1.19`.                    | Velocity       |
+| Any PlaceholderAPI placeholder | You have to use the `%identifier_options%` format from PlaceholderAPI. | Spigot/PaperMC |
 
 If you have an idea for another placeholder, let me know and I may add it if it is doable.
 
