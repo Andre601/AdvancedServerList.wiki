@@ -50,6 +50,7 @@ Please make sure to read the Notes about possible limitations.
 | `${player name}`               | Displays the player's name. Player needs to join at least once before. | All            |
 | `${player protocol}`           | Displays the player's protocol version (i.e. 759 for 1.19).            | All            |
 | `${player version}`            | Displays the player's MC version such as `MC 1.19`.                    | Velocity       |
+| `${server host}`               | Displays the Address of the server the player pinged.                  | All            |
 | Any PlaceholderAPI placeholder | You have to use the `%identifier_options%` format from PlaceholderAPI. | Spigot/PaperMC |
 
 If you have an idea for another placeholder, let me know and I may add it if it is doable.
