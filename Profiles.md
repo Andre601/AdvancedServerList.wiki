@@ -14,6 +14,7 @@ With the exception of priority are all other settings optional, tho at least one
 - [Conditions](#conditions)
   - [Operants](#operants)
 - [MOTD](#motd)
+- [HidePlayers](#hideplayers)
 - [Players](#players)
 - [PlayerCount](#playercount)
 
@@ -100,6 +101,14 @@ The plugin will only use the first two lines provided. Any extra ones will be ig
 Remove this option or set it to `motd: []` to not change the MOTD.
 
 Basic colours such as `<aqua>` but also HEX colours (1.16+ only) and Gradients are supported through the MiniMessage format.
+
+## HidePlayers
+> **Type:** Boolean  
+> **Required:** No
+
+Allows you to hide the player count. Hiding it results in the player count being displayed as `???` rather than the usual `<online>/<max>` text.
+
+Note that when this option is set to true will the options [Players](#players) and [PlayerCount](#playercount) be ignored.
 
 ## Players
 > **Type:** String List  
