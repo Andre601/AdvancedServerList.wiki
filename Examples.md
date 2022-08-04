@@ -9,7 +9,7 @@ Feel free to suggest additional examples on my [Discord Server](https://discord.
 - [Versions](#versions)
   - [Different List for outdated Clients](#different-list-for-outdated-clients)
   - [Different MOTD for < 1.16](#different-motd-for--1.16)
-- [Spigot/PaperMC])#spigotpapermc)
+- [Spigot/PaperMC](#spigotpapermc)
   - [Different profile for banned Player](#different-profile-for-banned-player)
 - [Other](#other)
   - [Different profile for different host](#different-profile-for-different-host)
