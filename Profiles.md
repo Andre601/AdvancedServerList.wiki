@@ -44,23 +44,25 @@ Placeholders can be used in all options except for [Priority](#priority).
 
 Please make sure to read the Notes about possible limitations.
 
-| Placeholder                    | Notes                                                  | Platforms      | Requires cached player?* |
-| ------------------------------ | ------------------------------------------------------ | -------------- | ------------------------ |
-| `${player name}`               | The name of the player.                                | All            | Yes**                    |
-| `${player protocol}`           | The protocol version the player uses.                  | All            | No                       |
-| `${player version}`            | The version the player uses displayed as MC version.   | Velocity       | No                       |
-| `${player hasPlayedBefore}`    | Whether the player has played before on the server.    | Spigot/PaperMC | Yes                      |
-| `${player isBanned}`           | Whether the player has been banned from the server.    | Spigot/PaperMC | Yes                      | 
-| `${player isWhitelisted}`      | Whether the player has been whitelisted on the server. | Spigot/PaperMC | Yes                      |
-| `${player uuid}`               | The UUID of the Player.                                | Spigot/PaperMC | Yes                      |
-|                                |                                                        |                |                          |
-| `${server playersOnline}`      | The number of online players.                          | All            | No                       |
-| `${server playersMax}`         | The number of players that can join.                   | All            | No                       |
-| `${server host}`               | The domain/IP the player pinged.                       | All            | No                       |
-| Any PlaceholderAPI placeholder | uses the default `%<identifier>_<values>%` format.     | Spigot/PaperMC | Yes                      |
+| Placeholder                       | Notes                                                  | Platforms      | Requires cached player?* |
+| --------------------------------- | ------------------------------------------------------ | -------------- | ------------------------ |
+| `${player name}`                  | The name of the player.                                | All            | Yes**                    |
+| `${player protocol}`              | The protocol version the player uses.                  | All            | No                       |
+| `${player version}`               | The version the player uses displayed as MC version.   | Velocity       | No                       |
+| `${player hasPlayedBefore}`       | Whether the player has played before on the server.    | Spigot/PaperMC | Yes                      |
+| `${player isBanned}`              | Whether the player has been banned from the server.    | Spigot/PaperMC | Yes                      | 
+| `${player isWhitelisted}`         | Whether the player has been whitelisted on the server. | Spigot/PaperMC | Yes                      |
+| `${player uuid}`                  | The UUID of the Player.                                | Spigot/PaperMC | Yes                      |
+|                                   |                                                        |                |                          |
+| `${server playersOnline}`         | The number of online players.                          | All            | No                       |
+| `${server playersMax}`            | The number of players that can join.                   | All            | No                       |
+| `${server host}`                  | The domain/IP the player pinged.                       | All            | No                       |
+|                                   |                                                        |                |                          |
+| Any PlaceholderAPI placeholder*** | uses the default `%<identifier>_<values>%` format.     | Spigot/PaperMC | Yes                      |
 
 *When `Yes`, requires the player to have joined before while AdvancedServerList was running to have them "cached"  
-**Defaults to the text set in `unkown_player` in the `config.yml` when the player hasn't been cached yet.
+**Defaults to the text set in `unkown_player` in the `config.yml` when the player hasn't been cached yet.  
+***Cannot be used in [Conditions](#conditions)
 
 ----
 
