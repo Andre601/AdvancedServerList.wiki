@@ -44,17 +44,23 @@ Placeholders can be used in all options except for [Priority](#priority).
 
 Please make sure to read the Notes about possible limitations.
 
-| Placeholder                    | Notes                                                                  | Platforms      |
-| ------------------------------ | ---------------------------------------------------------------------- | -------------- |
-| `${players online}`            | Displays the current amount of players online.                         | All            |
-| `${players max}`               | Displays the total amount of players that can join.                    | All            |
-| `${player name}`               | Displays the player's name. Player needs to join at least once before. | All            |
-| `${player protocol}`           | Displays the player's protocol version (i.e. 759 for 1.19).            | All            |
-| `${player version}`            | Displays the player's MC version such as `MC 1.19`.                    | Velocity       |
-| `${server host}`               | Displays the Address of the server the player pinged.                  | All            |
-| Any PlaceholderAPI placeholder | You have to use the `%identifier_options%` format from PlaceholderAPI. | Spigot/PaperMC |
+| Placeholder                    | Notes                                                  | Platforms      | Requires cached player?* |
+| ------------------------------ | ------------------------------------------------------ | -------------- | ------------------------ |
+| `${player name}`               | The name of the player.                                | All            | Yes**                    |
+| `${player protocol}`           | The protocol version the player uses.                  | All            | No                       |
+| `${player version}`            | The version the player uses displayed as MC version.   | Velocity       | No                       |
+| `${player hasPlayedBefore}`    | Whether the player has played before on the server.    | Spigot/PaperMC | Yes                      |
+| `${player isBanned}`           | Whether the player has been banned from the server.    | Spigot/PaperMC | Yes                      | 
+| `${player isWhitelisted}`      | Whether the player has been whitelisted on the server. | Spigot/PaperMC | Yes                      |
+| `${player uuid}`               | The UUID of the Player.                                | Spigot/PaperMC | Yes                      |
+|                                |                                                        |                |                          |
+| `${server playersOnline}`      | The number of online players.                          | All            | No                       |
+| `${server playersMax}`         | The number of players that can join.                   | All            | No                       |
+| `${server host}`               | The domain/IP the player pinged.                       | All            | No                       |
+| Any PlaceholderAPI placeholder | uses the default `%<identifier>_<values>%` format.     | Spigot/PaperMC | Yes                      |
 
-If you have an idea for another placeholder, let me know and I may add it if it is doable.
+*When `Yes`, requires the player to have joined before while AdvancedServerList was running to have them "cached"
+**Defaults to the text set in `unkown_player` in the `config.yml` when the player hasn't been cached yet.
 
 ----
 
