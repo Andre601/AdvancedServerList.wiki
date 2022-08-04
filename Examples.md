@@ -8,7 +8,7 @@ Feel free to suggest additional examples on my [Discord Server](https://discord.
 
 - [Versions](#versions)
   - [Different List for outdated Clients](#different-list-for-outdated-clients)
-  - [Different MOTD for < 1.16](#different-motd-for--1.16)
+  - [Different MOTD for < 1.16](#different-motd-for--116)
 - [Spigot/PaperMC](#spigotpapermc)
   - [Different profile for banned Player](#different-profile-for-banned-player)
 - [Other](#other)
