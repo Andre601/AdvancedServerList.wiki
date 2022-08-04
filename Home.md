@@ -9,3 +9,4 @@ Welcome to the AdvancedServerList wiki!
   - [[MOTD|Profiles#motd]]
   - [[Players|Profiles#players]]
   - [[PlayerCount|Profiles#playercount]]
+- [[Examples]]
