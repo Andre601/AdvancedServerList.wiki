@@ -17,6 +17,7 @@ With the exception of priority are all other settings optional, tho at least one
 - [HidePlayers](#hideplayers)
 - [Players](#players)
 - [PlayerCount](#playercount)
+- [OneMore](#onemore)
 
 ----
 
@@ -137,6 +138,17 @@ Allows you to override the text that usually displays the current and total amou
 Remove this option or set it to `playerCount: ''` to not change the player count text.
 
 Only basic colours through the MiniMessage format (i.e. `<aqua>`) are supported.
+
+## OneMore
+> **Type:** Boolean  
+> **Required:** No
+
+When set to true will the max players count be altered to display the online numbers of players + 1.  
+This means, if 10 players are currently online will the player count show as `10/11`, when one joins the server will it update to `11/12`.
+
+**Note:**  
+This will also affect the `${server playersMax}` placeholder in the different Text options. It will NOT affect the placeholder when used in conditions.  
+That means that when used in conditions, the placeholder may display `20` as the max, while it would display `11` in the [MOTD](#motd) or [player count text](#playercount).
 
 ----
 
