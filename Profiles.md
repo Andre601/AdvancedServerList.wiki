@@ -17,7 +17,7 @@ With the exception of priority are all other settings optional, tho at least one
 - [HidePlayers](#hideplayers)
 - [Players](#players)
 - [PlayerCount](#playercount)
-- [OneMore](#onemore)
+- [XMore](#xmore)
 
 ----
 
@@ -139,16 +139,16 @@ Remove this option or set it to `playerCount: ''` to not change the player count
 
 Only basic colours through the MiniMessage format (i.e. `<aqua>`) are supported.
 
-## OneMore
-> **Type:** Boolean  
+## XMore
+> **Type:** Integer  
 > **Required:** No
 
-When set to true will the max players count be altered to display the online numbers of players + 1.  
-This means, if 10 players are currently online will the player count show as `10/11`, when one joins the server will it update to `11/12`.
+When set to 0 or higher, will this option alter the max players count, by adding `xMore` to the online player count.  
+For example: With 20 online players would `xMore: 0` show `20/20` and `20/21` with `xMore: 1`.
 
 **Note:**  
-This will also affect the `${server playersMax}` placeholder in the different Text options. It will NOT affect the placeholder when used in conditions.  
-That means that when used in conditions, the placeholder may display `20` as the max, while it would display `11` in the [MOTD](#motd) or [player count text](#playercount).
+The `${server playersMax}` placeholder will display the modified max player count when used in [MOTD](#motd), [Players](#players) or [PlayerCount](#playercount).  
+However, it will not use the modified max player count in conditions and instead use whatever the server/proxy has been configured to use.
 
 ----
 
