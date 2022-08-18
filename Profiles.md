@@ -17,6 +17,7 @@ With the exception of priority are all other settings optional, tho at least one
 - [HidePlayers](#hideplayers)
 - [Players](#players)
 - [PlayerCount](#playercount)
+- [Favicon](#favicon)
 - [XMore](#xmore)
 
 ----
@@ -138,6 +139,19 @@ Allows you to override the text that usually displays the current and total amou
 Remove this option or set it to `playerCount: ''` to not change the player count text.
 
 Only basic colours through the MiniMessage format (i.e. `<aqua>`) are supported.
+
+## Favicon
+> **Type:** String  
+> **Required:** No
+
+Gives you the option to override the favicon with a different one.
+
+Supported are:  
+- Valid URL pointing towards an image
+- `${player name}` placeholder to display the avatar of a player. Uses https://mc-heads.net for this.
+- Name of a file located in the `favicons` folder (i.e. `example.png`)
+
+AdvancedServerList will try to rescale the images to 64x64 pixels, so it's recommended to use an image with these dimensions.
 
 ## XMore
 > **Type:** Integer  
