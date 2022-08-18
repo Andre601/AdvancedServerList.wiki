@@ -13,6 +13,7 @@ Feel free to suggest additional examples on my [Discord Server](https://discord.
   - [Different profile for banned Player](#different-profile-for-banned-player)
 - [Other](#other)
   - [Different profile for different host](#different-profile-for-different-host)
+  - [Different profile for known player](#different-profile-for-known-player)
 
 ----
 ## Versions
@@ -95,4 +96,27 @@ conditions:
 motd:
 - '<grey>Please use <aqua>mc.example.com'
 - '<grey>to join our server.'
+```
+
+### Different profile for known player
+
+Display a different profile, if the player pinging the server is "known" by AdvancedServerList (Has joined before with the same IP).
+
+```yaml
+priority: 1
+
+conditions:
+- `${player name} != Anonymous` # "Anonymous" should be replaced with whatever you use in 'unknown_player'
+
+motd:
+- '<grey>Hello there <aqua>${player name}</aqua>!'
+- '<grey>It's nice to see you again.'
+
+# There is some weird behaviour/bug that requires us to close these tags
+# for each line...
+players:
+- '<grey>Welcome back <aqua>${player name}</aqua>!</grey>'
+- '<grey></grey>'
+- '<grey>Come and join <aqua>${server playersOnline}</aqua></grey>'
+- '<aqua>other players</aqua> <grey>on the Server!</grey>'
 ```
