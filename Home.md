@@ -10,5 +10,6 @@ Welcome to the AdvancedServerList wiki!
   - [[HidePlayers|Profiles#hideplayers]]
   - [[Players|Profiles#players]]
   - [[PlayerCount|Profiles#playercount]]
+  - [[Favicon|Profiles#favicon]]
   - [[XMore|Profiles#xmore]]
 - [[Examples]]
