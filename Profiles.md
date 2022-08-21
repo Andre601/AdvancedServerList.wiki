@@ -149,7 +149,8 @@ Gives you the option to override the favicon with a different one.
 Supported are:  
 - Valid URL pointing towards an image
 - `${player name}` placeholder to display the avatar of a player. Uses https://mc-heads.net for this.
-- Name of a file located in the `favicons` folder (i.e. `example.png`)
+- Name of a file located in the `favicons` folder (i.e. `example.png`).
+  The provided name has to end with `.png` and needs to be a valid PNG file.
 
 AdvancedServerList will try to rescale the images to 64x64 pixels, so it's recommended to use an image with these dimensions.
 
