@@ -48,7 +48,7 @@ priority: 1
 
 # Display this profile, if the version of the player is below 760 (1.19.1)
 conditions:
-- '${player protocol} < 760'
+- '${player protocol} < 735'
 
 motd:
 - '<grey>Welcome to <aqua>YourServer.com</aqua>!'
