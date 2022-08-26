@@ -46,7 +46,7 @@ This profile would display a MOTD without HEX colours if the player's version is
 ```yaml
 priority: 1
 
-# Display this profile, if the version of the player is below 760 (1.19.1)
+# Display this profile, if the version of the player is below 735 (1.16)
 conditions:
 - '${player protocol} < 735'
 
