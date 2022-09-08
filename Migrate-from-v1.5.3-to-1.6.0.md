@@ -1,5 +1,3 @@
-# Migrate from v1.5.3 to 1.6.0
-
 v1.6.0 brought some changes to the Structure of the Server List Profile that requires you to perform an update to your files.
 
 Migration should be relatively easy as you only have to update a few options:
