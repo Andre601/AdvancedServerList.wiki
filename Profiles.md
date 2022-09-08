@@ -1,6 +1,6 @@
 ## About
 
-> ### Note
+> ### Important
 > This page is about Profiles for v1.6.0 and newer!  
 > For v1.5.3 visit [[this page|Profiles (v1.5.3-and-older)]].
 
