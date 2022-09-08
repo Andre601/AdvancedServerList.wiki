@@ -1,5 +1,8 @@
 ## About
 
+> ### Looking for the current Profile options?
+> Click [[Here|Profiles]] to get to the page for v1.6.0 and newer!
+
 AdvancedServerList allows you to create multiple "profiles".  
 A Profile is simply a YAML file that contains a priority, conditions, motd, player list and/or player count.
 
