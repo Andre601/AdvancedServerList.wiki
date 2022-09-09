@@ -34,5 +34,5 @@ Welcome to the AdvancedServerList wiki!
 
 ### Links
 
-- [Discord Server]()
+- [Discord Server](https://discord.gg/6dazXp6)
 - [Report a Bug/Suggest a feature](https://github.com/Andre601/AdvancedServerList/issues)
