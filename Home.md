@@ -1,15 +1,33 @@
 Welcome to the AdvancedServerList wiki!
 
-### Pages
+## Pages
 
-- [[Profiles]]
+### Configuration
+
+- [[Profiles (v1.6.0+)|Profiles]]
   - [[Formatting|Profiles#formatting]]
+  - [[Note|Profiles#note]]
   - [[Priority|Profiles#priority]]
   - [[Conditions|Profiles#conditions]]
   - [[MOTD|Profiles#motd]]
-  - [[HidePlayers|Profiles#hideplayers]]
-  - [[Players|Profiles#players]]
-  - [[PlayerCount|Profiles#playercount]]
   - [[Favicon|Profiles#favicon]]
-  - [[XMore|Profiles#xmore]]
+  - [[PlayerCount|Profiles#playercount]]
 - [[Examples]]
+
+### Old (Deprecated
+
+- [[Profiles (v1.5.3 and older)]]
+  - [[Formatting|Profiles (v1.5.3 and older)#formatting]]
+  - [[Priority|Profiles (v1.5.3 and older)#priority]]
+  - [[Conditions|Profiles (v1.5.3 and older)#conditions]]
+  - [[MOTD|Profiles (v1.5.3 and older)#motd]]
+  - [[HidePlayers|Profiles (v1.5.3 and older)#hideplayers]]
+  - [[Players|Profiles (v1.5.3 and older)#players]]
+  - [[PlayerCount|Profiles (v1.5.3 and older)#playercount]]
+  - [[Favicon|Profiles (v1.5.3 and older)#favicon]]
+  - [[XMore|Profiles (v1.5.3 and older)#xmore]]
+- [[Examples (v1.5.3 and older)]]
+
+### Misc
+
+- [[Migrate from v1.5.3 to v1.6.0]]
