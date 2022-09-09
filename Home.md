@@ -32,7 +32,7 @@ Welcome to the AdvancedServerList wiki!
 
 - [[Migrate from v1.5.3 to v1.6.0]]
 
-### Links
+## Links
 
 - [Discord Server](https://discord.gg/6dazXp6)
 - [Report a Bug/Suggest a feature](https://github.com/Andre601/AdvancedServerList/issues)
