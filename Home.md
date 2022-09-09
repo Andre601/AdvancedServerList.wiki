@@ -31,3 +31,8 @@ Welcome to the AdvancedServerList wiki!
 ### Misc
 
 - [[Migrate from v1.5.3 to v1.6.0]]
+
+### Links
+
+- [Discord Server]()
+- [Report a Bug/Suggest a feature](https://github.com/Andre601/AdvancedServerList/issues)
