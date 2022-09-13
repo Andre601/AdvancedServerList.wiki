@@ -90,7 +90,7 @@ Only when these requirements are met will the server list profile be counted as 
 ----
 
 ## Priority
-> **Type:** Integer
+> **Type:** Integer (Whole number)
 
 Sets the priority for this profile. When checking available profiles will AdvancedServerList go through each in order of priority, starting with the highest number.  
 It will go through each file until it finds one that has `conditions` returning true (Default when no conditions are set).
