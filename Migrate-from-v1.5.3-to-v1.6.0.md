@@ -54,7 +54,7 @@ playerCount:
   
   text: '<grey>Hover Me!'
   
-  extaPlayers:
+  extraPlayers:
     enabled: true
     
     amount: 1
