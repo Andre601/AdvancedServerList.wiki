@@ -14,7 +14,7 @@ Welcome to the AdvancedServerList wiki!
   - [[PlayerCount|Profiles#playercount]]
 - [[Examples]]
 
-### Old (Deprecated
+### Old (Deprecated)
 
 - [[Profiles (v1.5.3 and older)]]
   - [[Formatting|Profiles (v1.5.3 and older)#formatting]]
