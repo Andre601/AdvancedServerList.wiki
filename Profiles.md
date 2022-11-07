@@ -70,7 +70,7 @@ Please make sure to read the Notes about possible limitations.
 |                                   |                                                        |                |                          |
 | Any PlaceholderAPI placeholder*** | uses the default `%<identifier>_<values>%` format.     | Spigot/PaperMC | Yes                      |
 
-*When `Yes`, requires the player to have joined before while AdvancedServerList was running to have them "cached"  
+*When `Yes`, requires the player to have joined before while AdvancedServerList was running to have them "cached". If `disable_cache` in the `config.yml` was set to true, will these placeholders not work.  
 **Defaults to the text set in `unkown_player` in the `config.yml` when the player hasn't been cached yet.  
 ***Cannot be used in [Conditions](#conditions)
 
