@@ -18,7 +18,8 @@ With the exception of priority are all other settings optional, tho at least one
 - [Priority](#priority)
 - [Conditions](#conditions)
   - [Operants](#operants)
-- [MOTD](#motd)
+- [MOTDS](#motds)
+- [MOTD (Deprecated)](#motd)
 - [Favicon](#favicon)
 - [PlayerCount](#playercount)
   - [HidePlayers](#hideplayers)
@@ -79,7 +80,7 @@ Please make sure to read the Notes about possible limitations.
 ## Note
 In order for a Server List Profile to be considered "valid" will you need to set a [Priority](#priority) AND add AT LEAST one of the following options:
 
-- [`MOTD`](#motd) with at least one line of text.
+- [`MOTD`](#motd) or [`MOTDs`](#motds) with at least one line of text.
 - [`Favicon`](#favicon) with a non-empty String.
 - [`HidePlayers`](#hidePlayers) with value `true`.
 - [`Hover`](#hover) with at least one line of text.
@@ -120,8 +121,31 @@ The following operands are supported:
 **Important!**  
 Due to how expressions are currently parsed can you only use one operant per entry!
 
+## MOTDs
+> **Type:** String List
+
+> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **Note**  
+> Available since v1.9.0
+
+Allows you to set multiple MOTDs to display in the Server list.  
+Each entry is a single MOTD. To display two lines, use the `|-` option of YAML for multiple lines.
+
+Example:  
+```yaml
+motds:
+  - |-
+    MOTD 1 Line 1
+    MOTD 1 Line 2
+  - |-
+    MOTD 2 Line 1
+    MOTD 2 Line 2
+```
+
 ## MOTD
 > **Type:** String List
+
+> ![alert-svg](https://octicons.andre601.ch/alert/d29922/16) **Warning**  
+> This option is deprecated. It may still work, but it is not guaranteed!
 
 Allows you to set the MOTD to display in the server list.  
 The plugin will only use the first two lines provided. Any extra ones will be ignored.
