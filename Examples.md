@@ -30,7 +30,7 @@ priority: 1
 
 # Display this profile, if the version of the player is below 760 (1.19.1)
 conditions:
-- '${player protocol} < 760'
+  - '${player protocol} < 760'
 
 motds:
   - |-
@@ -50,7 +50,7 @@ priority: 1
 
 # Display this profile, if the version of the player is below 735 (1.16)
 conditions:
-- '${player protocol} < 735'
+  - '${player protocol} < 735'
 
 motds:
   - |-
@@ -71,7 +71,7 @@ Displays a separate profile for when the player has been banned from the server.
 priority: 1
 
 conditions:
-- '${player isBanned} = true'
+  - '${player isBanned} = true'
 
 motds:
   - |-
@@ -96,7 +96,7 @@ Display a different profile when the playing pings a specific domain/IP.
 priority: 1
 
 conditions:
-- '${server host} = other.example.com'
+  - '${server host} = other.example.com'
 
 motds:
   - |-
@@ -112,7 +112,7 @@ Display a different profile, if the player pinging the server is "known" by Adva
 priority: 1
 
 conditions:
-- `${player name} != Anonymous` # "Anonymous" should be replaced with whatever you use in 'unknown_player'
+  - `${player name} != Anonymous` # "Anonymous" should be replaced with whatever you use in 'unknown_player'
 
 motds:
   - |-
