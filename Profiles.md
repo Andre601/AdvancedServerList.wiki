@@ -124,8 +124,7 @@ Due to how expressions are currently parsed can you only use one operant per ent
 ## MOTDs
 > **Type:** String List
 
-> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **Note**  
-> Available since v1.9.0
+> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **Available since v1.9.0**
 
 Allows you to set multiple MOTDs to display in the Server list.  
 Each entry is a single MOTD. To display two lines, use the `|-` option of YAML for multiple lines.
@@ -144,8 +143,7 @@ motds:
 ## MOTD
 > **Type:** String List
 
-> ![alert-svg](https://octicons.andre601.ch/alert/d29922/16) **Warning**  
-> This option is deprecated. It may still work, but it is not guaranteed!
+> ![alert-svg](https://octicons.andre601.ch/alert/d29922/16) **This option is deprecated. It may still work, but it is not guaranteed!**
 
 Allows you to set the MOTD to display in the server list.  
 The plugin will only use the first two lines provided. Any extra ones will be ignored.
