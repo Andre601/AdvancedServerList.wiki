@@ -78,6 +78,7 @@ Please make sure to read the Notes about possible limitations.
 ----
 
 ## Note
+
 In order for a Server List Profile to be considered "valid" will you need to set a [Priority](#priority) AND add AT LEAST one of the following options:
 
 - [`MOTD`](#motd) or [`MOTDs`](#motds) with at least one line of text.
@@ -91,22 +92,25 @@ Only when these requirements are met will the server list profile be counted as 
 ----
 
 ## Priority
-> **Type:** Integer (Whole number)
 
-Sets the priority for this profile. When checking available profiles will AdvancedServerList go through each in order of priority, starting with the highest number.  
-It will go through each file until it finds one that has `conditions` returning true (Default when no conditions are set).
+Sets the priority for this profile. The value can be any positive whole number.
+
+When checking available profiles will AdvancedServerList go through each in order of priority, starting with the highest number.  
+It will go through each file until it finds one that has [`conditions`](#conditions) returning true (Default when no conditions are set).
 
 This means if you have a file with priority 0 and a condition that checks if a player uses 758 (MC 1.18) or older and another file with priority 1 and no condition will AdvancedServerList use the second file, even when the said player uses MC 1.18.
 
 ## Conditions
-> **Type:** String List
 
 Allows you to define a collection of conditions that need to be met in order to have the profile displayed.  
 This setting works best with a [higher priority](#priority) to make sure it is checked first before any other file.
 
 Only when **all** conditions return true will the profile be shown.
 
+Remove this option or set it to `conditions: []` to not have any conditions set (Will default to returning true).
+
 ### Operants
+
 The following operands are supported:
 
 | Operant | Description |
@@ -122,12 +126,15 @@ The following operands are supported:
 Due to how expressions are currently parsed can you only use one operant per entry!
 
 ## MOTDs
-> **Type:** String List
 
 > ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **Available since v1.9.0**
 
-Allows you to set multiple MOTDs to display in the Server list.  
-Each entry is a single MOTD. To display two lines, use the `|-` option of YAML for multiple lines.
+Allows you to set a list of MOTDs that AdvancedServerList should select from.  
+You can use `|-` for having 2 lines per MOTD (See example below).
+
+The MOTDs support basic colours (i.e. `<aqua>`), HEX colours (1.16+ only) and gradients using the MiniMessage format.
+
+To not change your default MOTD, remove this option or set it to an empty list (`motds: []`).
 
 Example:  
 ```yaml
@@ -141,63 +148,70 @@ motds:
 ```
 
 ## MOTD
-> **Type:** String List
 
 > ![alert-svg](https://octicons.andre601.ch/alert/d29922/16) **This option is deprecated. It may still work, but it is not guaranteed!**
 
-Allows you to set the MOTD to display in the server list.  
-The plugin will only use the first two lines provided. Any extra ones will be ignored.
+> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **The [MOTDs option](#motds) takes priority if both options are present!**
 
-Basic colours such as `<aqua>` but also HEX colours (1.16+ only) and Gradients are supported through the MiniMessage format.
+Allows you to set the MOTD to display in the server list.  
+Unlike [MOTDs](#motds) does this option only allow a single MOTD to be set, where each List entry is another line (Only the first two lines are shown)
+
+The MOTD supports basic colours (i.e. `<aqua>`), HEX colours (1.16+ only) and gradients using the MiniMessage format.
+
+To not change your default MOTD, remove this option or change it to `motd: []`
 
 ## Favicon
-> **Type:** String
 
 Gives you the option to override the favicon with a different one.
 
-Supported are:  
-- Valid URL pointing towards an image
-- `${player name}` placeholder to display the avatar of a player. Uses https://mc-heads.net for this.
-- Name of a file located in the `favicons` folder (i.e. `example.png`).  
-  The provided name has to end with `.png` and needs to be a valid PNG file.
+You can provide one of three possible options:
+
+1. A URL pointing to a valid PNG image.
+2. The `${player name}` placeholder to display the player's skin (Uses https://mc-heads.net).
+3. Name of a valid PNG file located in the `favicons` folder. Provided name needs to end with `.png`.
 
 AdvancedServerList will try to rescale the images to 64x64 pixels, so it's recommended to use an image with these dimensions.
 
 ## PlayerCount
+
 Contains settings related to the player count (The text next to the ping that displays online players and how many can join at most).
 
 ### HidePlayers
-> **Type:** Boolean
 
-When set to true will the player count be replaced with `???` and no players/text is shown when hovering over it.  
-Please note that when this is enabled will any other `playerCount` setting (With Exception for `extraPlayers`) be ignored.
+Whether the player count should be hidden or not.  
+When this option is set to `true` will the player count be replaced with `???`. Additionally will the [text](#text) and [hover](#hover) option be ignored.
 
 ### Hover
-> **Type:** String List
 
 Allows you to set a List of lines to display instead of the usual online players when hovering over the player count text.
 
+Only basic colours and formatting options are supported using the MiniMessage format.
+
+Remove this option or set it to `hover: []` to not override the displayed Players.
+
 ### Text
-> **Type:** String
 
-Allows you to override the `<online>/<max>` text usually displayed on the player count.  
-Keep in mind that when used will the Server appear as "outdated" for your client. This is intentional as we modify the "outdated client" message to display the custom text.
+Allows you to override the `<online>/<max>` text usually displayed on the player count.
 
-Note that only basic colour and formatting codes such as `<aqua>` or `<bold>` are supported.
+Note that using this option will make the server appear as outdated, due to AdvancedServerList modifying the "Outdated Server" message that is usually displayed to provide this feature. This is nothing that can be fixed.
+
+Only basic colours and formatting options are supported using the MiniMessage format.
+
+Remove this option or set it to `text: ''` to not override the player count.
 
 ### ExtraPlayers
+
 Contains settings to modify the Max player count.
 
 #### Enabled
-> **Type:** Boolean
 
-When set to true will the plugin modify the max player count by taking the current number of online players and adding [`amount`](#amount) to it.
+When set to true will the plugin modify the max player count by taking the current number of online players and add [`amount`](#amount) to it.
 
 #### Amount
-> **Type:** Integer (Whole number)
 
-When [`Enabled`](#enabled) is set to true will AdvancedServerList take the number of online players and add the provided amount to it to then use as the max player count.  
-This means that with 10 players online and amount set to 1, will the player count - if unmodified - be displaying `10/11` and with -1 `10/9`
+This option only works when [`Enabled`](#enabled) was set to true.
 
-**Note:**  
-This option will also modify the `${server playersMax}` option with exception for when it is used in [`Conditions`](#conditions)
+Sets the number to add to the current player count on the server before using it as the new max player count.  
+Example: When set to `1` will 10 players display as `10/11` and with `-1` will it be displayed as `10/9`.
+
+> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **This option affects the output of `${server maxPlayers}` (Except when used in [conditions](#conditions)**
