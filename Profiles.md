@@ -18,7 +18,8 @@ With the exception of priority are all other settings optional, tho at least one
 - [Priority](#priority)
 - [Conditions](#conditions)
   - [Operants](#operants)
-- [MOTDS](#motds)
+- [Profiles](#profiles)
+- [MOTDS](#motds) (Removed since v1.10.0)
 - [MOTD (Deprecated)](#motd)
 - [Favicon](#favicon)
 - [PlayerCount](#playercount)
@@ -125,9 +126,37 @@ The following operands are supported:
 **Important!**  
 Due to how expressions are currently parsed can you only use one operant per entry!
 
+## Profiles
+
+> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **Available since v1.10.0**
+
+This option allows you to create multiple instances of different settings of the server list profile.  
+Whenever this option is present will AdvancedServerList take the values of whatever options are present from a randomly selected entry and use it for the server list.
+
+Any non-existing option will be replaced by the option present in the file itself. I.e. if the first entry doesn't have a [`motd`](#motd) option defined, will the option from the file be used, if present.
+
+### Example
+```yaml
+priority: 1
+
+profiles:
+  - motd:
+      - Line 1
+      - Line 2
+    playerCount:
+      text: 'Awesome!'
+  - playerCount:
+      text: 'Also Awesome'
+
+motd:
+  - Line A
+  - Line B
+```
+The above example may either show a server list entry with MOTD `Line 1\nLine 2` and Player count text `Awesome!` or a server list entry with `Line A\nLine B` as MOTD and `Also Awesome` as player count text.
+
 ## MOTDs
 
-> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **Available since v1.9.0**
+> ![alert-svg](https://octicons.andre601.ch/alert/d29922/16) **Only available in v1.9.0**
 
 Allows you to set a list of MOTDs that AdvancedServerList should select from.  
 You can use `|-` for having 2 lines per MOTD (See example below).
@@ -136,7 +165,7 @@ The MOTDs support basic colours (i.e. `<aqua>`), HEX colours (1.16+ only) and gr
 
 To not change your default MOTD, remove this option or set it to an empty list (`motds: []`).
 
-Example:  
+### Example:  
 ```yaml
 motds:
   - |-
@@ -148,10 +177,6 @@ motds:
 ```
 
 ## MOTD
-
-> ![alert-svg](https://octicons.andre601.ch/alert/d29922/16) **This option is deprecated. It may still work, but it is not guaranteed!**
-
-> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **The [MOTDs option](#motds) takes priority if both options are present!**
 
 Allows you to set the MOTD to display in the server list.  
 Unlike [MOTDs](#motds) does this option only allow a single MOTD to be set, where each List entry is another line (Only the first two lines are shown)
