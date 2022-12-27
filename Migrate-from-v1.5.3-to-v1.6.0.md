@@ -16,17 +16,17 @@ Assume we have the following file from v1.5.3...
 priority: 0
 
 motd:
-- 'Line 1'
-- 'Line 2'
+  - 'Line 1'
+  - 'Line 2'
 
 favicon: '${player name}'
 
 hidePlayers: false
 
 players:
-- 'Line 1'
-- 'Line 2'
-- 'Line 3'
+  - 'Line 1'
+  - 'Line 2'
+  - 'Line 3'
 
 playerCount: '<grey>Hover Me!'
 
@@ -39,8 +39,8 @@ xMore: 1
 priority: 0
 
 motd:
-- 'Line 1'
-- 'Line 2'
+  - 'Line 1'
+  - 'Line 2'
 
 favicon: '${player name}'
 
@@ -48,9 +48,9 @@ playerCount:
   hidePlayers: false
   
   hover:
-  - 'Line 1'
-  - 'Line 2'
-  - 'Line 3'
+    - 'Line 1'
+    - 'Line 2'
+    - 'Line 3'
   
   text: '<grey>Hover Me!'
   
