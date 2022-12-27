@@ -7,6 +7,8 @@
   - [[Note|Profiles#note]]
   - [[Priority|Profiles#priority]]
   - [[Conditions|Profiles#conditions]]
+  - [[Profiles|Profiles#profiles]]
+  - [[MOTDs|Profiles#motds]] (Removed since v1.10.0)
   - [[MOTD|Profiles#motd]]
   - [[Favicon|Profiles#favicon]]
   - [[PlayerCount|Profiles#playercount]]
