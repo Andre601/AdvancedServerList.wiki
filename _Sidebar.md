@@ -31,6 +31,7 @@
 ### Misc
 
 - [[Migrate from v1.5.3 to v1.6.0]]
+- [[Migrate from v1.9.0 to v1.10.0]]
 
 ## Links
 
