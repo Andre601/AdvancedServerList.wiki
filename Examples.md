@@ -1,5 +1,8 @@
 ## About
 
+> ### Note
+> These examples only work for the latest version (1.10.0)!
+
 This page lists some examples you may want to use for your proxy or server.
 
 Feel free to suggest additional examples on my [Discord Server](https://discord.gg/6dazXp6) in the `#advancedserverlist` channel.
@@ -14,6 +17,7 @@ Feel free to suggest additional examples on my [Discord Server](https://discord.
 - [Other](#other)
   - [Different profile for different host](#different-profile-for-different-host)
   - [Different profile for known player](#different-profile-for-known-player)
+  - [Random MOTD but same hover](#random-motd-but-same-hover)
 
 ----
 ## Versions
@@ -32,10 +36,9 @@ priority: 1
 conditions:
   - '${player protocol} < 760'
 
-motds:
-  - |-
-    <red>You are using an outdated client!
-    <red>Please update to 1.19.1 to join.
+motd:
+  - <red>You are using an outdated client!
+  - <red>Please update to 1.19.1 to join.
 
 playerCount:
   text: '<red>Outdated Client!'
@@ -52,10 +55,9 @@ priority: 1
 conditions:
   - '${player protocol} < 735'
 
-motds:
-  - |-
-    <grey>Welcome to <aqua>YourServer.com</aqua>!
-    <grey>Enjoy your stay.
+motd:
+  - <grey>Welcome to <aqua>YourServer.com</aqua>!
+  - <grey>Enjoy your stay.
 ```
 
 ----
@@ -73,10 +75,9 @@ priority: 1
 conditions:
   - '${player isBanned} = true'
 
-motds:
-  - |-
-    <red>You have been <bold>BANNED</bold>!
-    <red>Go away.
+motd:
+  - <red>You have been <bold>BANNED</bold>!
+  - <red>Go away.
 
 # Don't show the player count to the banned player.
 playerCount:
@@ -98,10 +99,9 @@ priority: 1
 conditions:
   - '${server host} = other.example.com'
 
-motds:
-  - |-
-    <grey>Please use <aqua>mc.example.com
-    <grey>to join our server.
+motd:
+  - <grey>Please use <aqua>mc.example.com
+  - <grey>to join our server.
 ```
 
 ### Different profile for known player
@@ -114,10 +114,9 @@ priority: 1
 conditions:
   - `${player name} != Anonymous` # "Anonymous" should be replaced with whatever you use in 'unknown_player'
 
-motds:
-  - |-
-    <grey>Hello there <aqua>${player name}</aqua>!
-    <grey>It's nice to see you again.
+motd:
+  - <grey>Hello there <aqua>${player name}</aqua>!
+  - <grey>It's nice to see you again.
 
 playerCount:
   hover:
@@ -125,4 +124,25 @@ playerCount:
     - '<grey>'
     - '<grey>Come and join <aqua>${server playersOnline}'
     - '<aqua>other players</aqua> <grey>on the Server!'
+```
+
+### Random MOTD but same hover
+
+v1.10.0 of AdvancedServerList introduced an option called `profiles`. It allows you to create multiple variants of an MOTD, playercount, etc. while also supporting the normal (global) options as a fallback.
+
+The following example will create a profile that has a randomized MOTD, but the same hover for both:
+```yaml
+priority: 1
+
+profiles:
+  - motd:
+      - 'A randomized MOTD.'
+      - 'Lines change, but hover is the same.'
+  - motd: ['Different Syntax.', 'May be more readable.']
+
+playerCount:
+  hover:
+    - 'This player count hover always'
+    - 'stays the same, no matter what'
+    - 'MOTD is being used here.'
 ```
