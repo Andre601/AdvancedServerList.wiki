@@ -20,7 +20,7 @@ With the exception of priority are all other settings optional, tho at least one
   - [Operants](#operants)
 - [Profiles](#profiles)
 - [MOTDS](#motds) (Removed since v1.10.0)
-- [MOTD (Deprecated)](#motd)
+- [MOTD](#motd)
 - [Favicon](#favicon)
 - [PlayerCount](#playercount)
   - [HidePlayers](#hideplayers)
