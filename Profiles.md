@@ -54,27 +54,39 @@ Also, remember that features such as HEX colours only work on a 1.16+ server/pro
 AdvancedServerList supports a placeholder pattern adopted from [BungeeTabListPlus](https://github.com/CodeCrafter47/BungeeTabListPlus), meaning the general format is `${<target> <identifier>}`.  
 Placeholders can be used in all options except for [Priority](#priority).
 
-Please make sure to read the Notes about possible limitations.
+#### Player
 
-| Placeholder                       | Notes                                                  | Platforms      | Requires cached player?* |
-| --------------------------------- | ------------------------------------------------------ | -------------- | ------------------------ |
-| `${player name}`                  | The name of the player.                                | All            | Yes**                    |
-| `${player protocol}`              | The protocol version the player uses.                  | All            | No                       |
-| `${player version}`               | The version the player uses displayed as MC version.   | Velocity       | No                       |
-| `${player hasPlayedBefore}`       | Whether the player has played before on the server.    | Spigot/PaperMC | Yes                      |
-| `${player isBanned}`              | Whether the player has been banned from the server.    | Spigot/PaperMC | Yes                      | 
-| `${player isWhitelisted}`         | Whether the player has been whitelisted on the server. | Spigot/PaperMC | Yes                      |
-| `${player uuid}`                  | The UUID of the Player.                                | Spigot/PaperMC | Yes                      |
-|                                   |                                                        |                |                          |
-| `${server playersOnline}`         | The number of online players.                          | All            | No                       |
-| `${server playersMax}`            | The number of players that can join.                   | All            | No                       |
-| `${server host}`                  | The domain/IP the player pinged.                       | All            | No                       |
-|                                   |                                                        |                |                          |
-| Any PlaceholderAPI placeholder*** | uses the default `%<identifier>_<values>%` format.     | Spigot/PaperMC | Yes                      |
+| Placeholder                       | Notes                                                  | Platforms      | Requires cached player?`*` |
+| --------------------------------- | ------------------------------------------------------ | -------------- | -------------------------- |
+| `${player name}`                  | The name of the player.                                | All            | Yes`**`                    |
+| `${player protocol}`              | The protocol version the player uses.                  | All            | No                         |
+| `${player uuid}`                  | The UUID of the Player.                                | All            | Yes`***`                   |
+| `${player version}`               | The version the player uses displayed as MC version.   | Velocity       | No                         |
+| `${player hasPlayedBefore}`       | Whether the player has played before on the server.    | Spigot/PaperMC | Yes                        |
+| `${player isBanned}`              | Whether the player has been banned from the server.    | Spigot/PaperMC | Yes                        |
+| `${player isWhitelisted}`         | Whether the player has been whitelisted on the server. | Spigot/PaperMC | Yes                        |
 
-*When `Yes`, requires the player to have joined before while AdvancedServerList was running to have them "cached". If `disable_cache` in the `config.yml` was set to true, will these placeholders not work.  
-**Defaults to the text set in `unkown_player` in the `config.yml` when the player hasn't been cached yet.  
-***Cannot be used in [Conditions](#conditions)
+`*` When set to `Yes` does the Placeholder require the player to have joined before while ASL was running. Placeholders requiring a cached player won't work if `disable_cache` is enabled.
+
+`**` Will default to whatever value is set in `unknown_player` in the config.yml
+
+`***` Will default to whatever value is set in `unknwon_player_uuid` in the config.yml
+
+#### Server
+
+| Placeholder                       | Notes                                                  | Platforms      |
+| --------------------------------- | ------------------------------------------------------ | -------------- |
+| `${server playersOnline}`         | The number of online players.                          | All            |
+| `${server playersMax}`            | The number of players that can join.                   | All            |
+| `${server host}`                  | The domain/IP the player pinged.                       | All            |
+
+#### PlaceholderAPI
+
+On the Spigot and Paper version of AdvancedServerList can you use **any** placeholder offered by PlaceholderAPI using the default `%<identifier>_<values>%` format.
+
+This option requires the player to be cached, if the placeholder in question requires Player information (i.e. `%player_name%`).
+
+PlaceholderAPI placeholders can **NOT** be used in [Conditions](#conditions)
 
 ----
 
@@ -114,14 +126,16 @@ Remove this option or set it to `conditions: []` to not have any conditions set 
 
 The following operands are supported:
 
-| Operant | Description |
-| ------- | ---------------------------------- |
-| `<`     | Checks if X is less than Y. In the case of non-integers will it simply compare the lengths of each string.               |
-| `<=`    | Checks if X is less than OR equal to Y. In the case of non-integers will it simply compare the lengths of each string.   |
-| `>`     | Checks if X is larger than Y. In the case of non-integers will it simply compare the lengths of each string.             |
-| `>=`    | Checks if X is larger than OR equal to Y. In the case of non-integers will it simply compare the lengths of each string. |
-| `=`     | Checks if X and Y are equal.                                                                                             |
-| `!=`    | Checks if X and Y are NOT equal.                                                                                         |
+| Operant | Description                                  |
+| ------- | -------------------------------------------- |
+| `<`     | Checks if X is less than Y.`*`               |
+| `<=`    | Checks if X is less than OR equal to Y.`*`   |
+| `>`     | Checks if X is larger than Y.`*`             |
+| `>=`    | Checks if X is larger than OR equal to Y.`*` |
+| `=`     | Checks if X and Y are equal.                 |
+| `!=`    | Checks if X and Y are NOT equal.             |
+
+`*` If the provided value is not a number will it instead use the length of the provided text to compare.
 
 **Important!**  
 Due to how expressions are currently parsed can you only use one operant per entry!
@@ -185,6 +199,8 @@ The MOTD supports basic colours (i.e. `<aqua>`), HEX colours (1.16+ only) and gr
 
 To not change your default MOTD, remove this option or change it to `motd: []`
 
+To display multiple MOTDs, use the [Profiles option](#profiles).
+
 ## Favicon
 
 Gives you the option to override the favicon with a different one.
@@ -239,4 +255,4 @@ This option only works when [`Enabled`](#enabled) was set to true.
 Sets the number to add to the current player count on the server before using it as the new max player count.  
 Example: When set to `1` will 10 players display as `10/11` and with `-1` will it be displayed as `10/9`.
 
-> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **This option affects the output of `${server maxPlayers}` (Except when used in [conditions](#conditions)**
+> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **This option affects the output of `${server maxPlayers}` (Except when used in [conditions](#conditions))**
