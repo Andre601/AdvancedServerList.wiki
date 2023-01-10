@@ -9,6 +9,7 @@ Welcome to the AdvancedServerList wiki!
   - [[Note|Profiles#note]]
   - [[Priority|Profiles#priority]]
   - [[Conditions|Profiles#conditions]]
+  - [[Profiles|Profiles#profiles]]
   - [[MOTD|Profiles#motd]]
   - [[Favicon|Profiles#favicon]]
   - [[PlayerCount|Profiles#playercount]]
