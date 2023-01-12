@@ -142,7 +142,7 @@ Due to how expressions are currently parsed can you only use one operant per ent
 
 ## Profiles
 
-> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **Available since v1.10.0**
+> ![info] **Available since v1.10.0**
 
 This option allows you to create multiple instances of different settings of the server list profile.  
 Whenever this option is present will AdvancedServerList take the values of whatever options are present from a randomly selected entry and use it for the server list.
@@ -170,7 +170,7 @@ The above example may either show a server list entry with MOTD `Line 1\nLine 2`
 
 ## MOTDs
 
-> ![alert-svg](https://octicons.andre601.ch/alert/d29922/16) **Only available in v1.9.0**
+> ![warning] **Only available in v1.9.0**
 
 Allows you to set a list of MOTDs that AdvancedServerList should select from.  
 You can use `|-` for having 2 lines per MOTD (See example below).
@@ -255,4 +255,7 @@ This option only works when [`Enabled`](#enabled) was set to true.
 Sets the number to add to the current player count on the server before using it as the new max player count.  
 Example: When set to `1` will 10 players display as `10/11` and with `-1` will it be displayed as `10/9`.
 
-> ![info-svg](https://octicons.andre601.ch/info/58a6ff/16) **This option affects the output of `${server maxPlayers}` (Except when used in [conditions](#conditions))**
+> ![info] **This option affects the output of `${server maxPlayers}` (Except when used in [conditions](#conditions))**
+
+[info]: https://octicons.andre601.ch/info/58a6ff/16 "Info"
+[warning]: https://octicons.andre601.ch/alert/d29922/16 "Warning"
