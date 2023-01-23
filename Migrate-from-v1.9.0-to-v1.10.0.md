@@ -1,3 +1,6 @@
+> # ![wiki-moved](https://octicons.andre601.ch/alert/d29922/32) Wiki moved!
+> The wiki has been moved to a new location and can be found here: https://andre601.ch/AdvancedServerList
+
 `v1.9.0` has introduced a `motds` option which unfortunately has been removed in `1.10.0` again, which means any server list profile using this option is no longer working as expected.
 
 To fix this, you have to migrate the old `motds` option to the new `profiles[n].motd` option.
