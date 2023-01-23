@@ -1,3 +1,6 @@
+> # ![wiki-moved](https://octicons.andre601.ch/alert/d29922/32) Wiki moved!
+> The wiki has been moved to a new location and can be found here: https://andre601.ch/AdvancedServerList
+
 ## About
 
 This page lists some examples you may want to use for your proxy or server.
