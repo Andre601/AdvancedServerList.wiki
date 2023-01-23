@@ -1,3 +1,6 @@
+> # ![wiki-moved](https://octicons.andre601.ch/alert/d29922/32) Wiki moved!
+> The wiki has been moved to a new location and can be found here: https://andre601.ch/AdvancedServerList
+
 v1.6.0 brought some changes to the Structure of the Server List Profile that requires you to perform an update to your files.
 
 Migration should be relatively easy as you only have to update a few options:
